@@ -1,0 +1,116 @@
+{
+  "hero": {
+    "title": "Bagmane, where pioneering innovation meets architectural foresight.",
+    "description": "Bagmane Group, where groundbreaking innovation converges with architectural excellence. We pioneer the future of real estate, allowing you to experience true brilliance. Our expertise lies in creating transformative solutions for dynamic, forword-thinking companies, ensuring strategic advantage and sustainable success.",
+    "subtitle": "Our avant-garde developements have transformed Bengaluru's landscape, leaving a lasting impact on this vibrant city. With a vision to replicate this success, we are ready to make significant strides in Chennai, Delhi, and Goa."
+  },
+  "statistics": {
+    "title": "Inspiring Possibilities,",
+    "subtitle": "Defining Workspaces.",
+    "stats": [
+      {
+        "number": "300+",
+        "label": "ACRES",
+        "description": "Total Campus Area"
+      },
+      {
+        "number": "24.4M",
+        "label": "SQ FT",
+        "description": "Total Development Size Operational"
+      },
+      {
+        "number": "70+",
+        "description": "Total Occupancies"
+      },
+      {
+        "number": "5.3 M",
+        "label": "SQ FT",
+        "description": "Under Construction"
+      }
+    ]
+  },
+  "events": {
+    "title": "What's happening at Bagmane",
+    "currentEvent": {
+      "title": "Bagmane Cricket League",
+      "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto.",
+      "images": [
+        "https://images.pexels.com/photos/1618200/pexels-photo-1618200.jpeg",
+        "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg",
+        "https://images.pexels.com/photos/1661950/pexels-photo-1661950.jpeg",
+        "https://images.pexels.com/photos/1661951/pexels-photo-1661951.jpeg",
+        "https://images.pexels.com/photos/2281550/pexels-photo-2281550.jpeg",
+        "https://images.pexels.com/photos/1618201/pexels-photo-1618201.jpeg"
+      ]
+    }
+  },
+  "portfolio": {
+    "title": "Our Portfolio",
+    "projects": [
+      {
+        "id": 1,
+        "image": "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg",
+        "title": "Modern Office Complex"
+      },
+      {
+        "id": 2,
+        "image": "https://images.pexels.com/photos/164336/pexels-photo-164336.jpeg",
+        "title": "Corporate Headquarters"
+      },
+      {
+        "id": 3,
+        "image": "https://images.pexels.com/photos/416320/pexels-photo-416320.jpeg",
+        "title": "Commercial Tower"
+      },
+      {
+        "id": 4,
+        "image": "https://images.pexels.com/photos/1370704/pexels-photo-1370704.jpeg",
+        "title": "Business Park"
+      },
+      {
+        "id": 5,
+        "image": "https://images.pexels.com/photos/1134176/pexels-photo-1134176.jpeg",
+        "title": "Tech Campus"
+      },
+      {
+        "id": 6,
+        "image": "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg",
+        "title": "Innovation Center"
+      },
+      {
+        "id": 7,
+        "image": "https://images.pexels.com/photos/1115804/pexels-photo-1115804.jpeg",
+        "title": "Mixed Use Development"
+      },
+      {
+        "id": 8,
+        "image": "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg",
+        "title": "Residential Complex"
+      }
+    ]
+  },
+  "showcaseProjects": [
+    {
+      "id": "hospitality",
+      "title": "Hospitality lorem ipsum",
+      "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi",
+      "image": "https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg",
+      "brand": "Marriott",
+      "imgURL": "https://www.pngmart.com/files/23/Marriott-Logo-PNG-Image.png"
+    },
+    {
+      "id": "retail",
+      "title": "Retail lorem ipsum",
+      "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi",
+      "image": "https://images.pexels.com/photos/1034584/pexels-photo-1034584.jpeg",
+      "brands": [
+        "https://logos-world.net/wp-content/uploads/2021/08/Dominos-Logo-2012-present.png",
+        "https://upload.wikimedia.org/wikipedia/commons/b/b5/CB2022logo.png",
+        "https://pngimg.com/d/kfc_PNG53.png",
+        "https://foodbrandlogo.com/wp-content/uploads/2024/12/Subway-logo-1024x580.webp",
+        "https://www.dealivore.in/uploads/store/chaayos-coupons-1651209913710.png",
+        "https://elementsmall.com/wp-content/uploads/2023/03/Onesta_Logo_page-0001-scaled.jpg"
+      ]
+    }
+  ]
+}
